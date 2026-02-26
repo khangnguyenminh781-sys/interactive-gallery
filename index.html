@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>My Interactive Photo Gallery</h1>
+
+<div class="gallery">
+  <img src="https://picsum.photos/id/1015/200"
+       alt="Mountain"
+       onmouseover="upDate(this)"
+       onmouseleave="unDo()">
+
+  <img src="https://picsum.photos/id/1016/200"
+       alt="Forest"
+       onmouseover="upDate(this)"
+       onmouseleave="unDo()">
+
+  <img src="https://picsum.photos/id/1018/200"
+       alt="River"
+       onmouseover="upDate(this)"
+       onmouseleave="unDo()">
+
+  <img src="https://picsum.photos/id/1020/200"
+       alt="Lake"
+       onmouseover="upDate(this)"
+       onmouseleave="unDo()">
+
+  <img src="https://picsum.photos/id/1024/200"
+       alt="Dog"
+       onmouseover="upDate(this)"
+       onmouseleave="unDo()">
+
+  <img src="https://picsum.photos/id/1025/200"
+       alt="Beach"
+       onmouseover="upDate(this)"
+       onmouseleave="unDo()">
+</div>
+
+<p id="display">Hover or focus on an image</p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
